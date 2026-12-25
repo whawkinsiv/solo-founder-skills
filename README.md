@@ -10,7 +10,7 @@ In Claude Code:
 
 ```
 /plugin marketplace add whawkinsiv/solo-founder-skills
-/plugin install solo-founder@solo-founder-skills-marketplace
+/plugin install solo-founder-skills@solo-founder-skills-marketplace
 ```
 
 Not sure where to start? Ask "where do I start?" The `journey` skill finds your stage and names your next step.
@@ -41,7 +41,15 @@ Not sure where to start? Ask "where do I start?" The `journey` skill finds your 
 | Run | **finances** | Your quit number, your runway, and whether the business survives without outside money |
 | Run | **legal** | Entity, terms, privacy policy, and data rights, drafted for a lawyer to review |
 
-Skills load automatically when your request matches them. You can also call one directly, for example `/solo-founder:validate`.
+Skills load automatically when your request matches them. You can also call one directly, for example `/solo-founder-skills:validate`.
+
+## What it runs and sends
+
+The plugin is Markdown only. It has no scripts, hooks, or servers, and it collects nothing.
+
+One skill contacts an outside service. **domain-name** checks whether a name is available by looking it up in public DNS and at [rdap.org](https://about.rdap.org/), which forwards the question to the domain's registry. Both see the names you check. Claude tells you before it does this.
+
+The other skills can lead Claude to use its normal tools in your project, such as editing files or running your tests. Your Claude Code permission settings apply as usual.
 
 ## Design rules
 
@@ -52,4 +60,4 @@ Skills load automatically when your request matches them. You can also call one 
 
 ## Author
 
-Will Hawkins ([@whawkinsiv](https://github.com/whawkinsiv)). MIT license.
+Will Hawkins ([whawkinsiv on GitHub](https://github.com/whawkinsiv)). MIT license.

@@ -2,7 +2,7 @@
 name: domain-name
 description: "Use this skill when the founder needs to name a product or company and find a domain: 'name my product,' 'what should I call it,' 'help me pick a domain,' 'is this a good name,' 'my domain is taken,' 'check if this name is available,' or a pasted list of candidate names. Scores names against ten rules, then checks domain availability with DNS and RDAP. Not for pointing DNS at a host once the name is chosen (use go-live) or for writing page copy (use landing-page)."
 metadata:
-  version: 1.0.0
+  version: 1.1.0
 ---
 
 # Naming a product and getting the domain
@@ -71,24 +71,19 @@ Cover every kind during generation. Do not cap any kind in the results. If one p
 
 Keep the names the founder reacted to, plus any scoring 16 or more. Drop anything under 12. For each survivor, try two variants that fix its weakest rule.
 
-### Step 6: Run the checker
+### Step 6: Check availability
 
-Pick the two or three suffixes worth having for each name, from the acceptable set. Then run the script. The path is relative to the folder that holds this SKILL.md:
+Pick the two or three suffixes worth having for each name, from the acceptable set. Tell the founder that the check sends the candidate names to public DNS and to rdap.org.
 
-```bash
-python3 scripts/check-availability.py foothold.dev traction.com momentum.app
-python3 scripts/check-availability.py --file candidates.txt
-```
-
-The script checks DNS first (a nameserver record proves a domain is taken, fast and free), then the registry's RDAP record for anything that survives. Keep lists under about 20 domains per run.
+Read `references/availability.md` and follow it. It checks DNS first (a nameserver record proves a domain is taken), then the registry's RDAP record for anything that survives. Give each domain one verdict:
 
 | Verdict | Means | Do |
 |---|---|---|
 | `TAKEN` | Registered | Drop it, or check whether it is parked and for sale |
-| `LIKELY FREE` | No nameservers and no registry record | Real candidate. Confirm at a registrar checkout |
-| `UNVERIFIABLE` | The script cannot tell | Search it at a registrar by hand. Never present it as available |
+| `LIKELY FREE` | No nameservers, and the registry has no record | Real candidate. Confirm at a registrar checkout |
+| `UNVERIFIABLE` | The check cannot tell | Search it at a registrar by hand. Never present it as available |
 
-`UNVERIFIABLE` appears when a suffix has no RDAP server (`.io`, `.co`, `.me`, `.sh`) or when the request was rate-limited. `LIKELY FREE` is not a purchase: DNS and RDAP can lag a fresh registration, and premium names look free but are not for sale.
+Never guess availability from memory. `LIKELY FREE` is not a purchase: DNS and RDAP can lag a fresh registration, and premium names look free but are not for sale.
 
 ### Step 7: Check the rest of "ownable"
 
@@ -137,7 +132,7 @@ Ask how the founder wants the session saved. The default is a Markdown file in a
 
 - **Every candidate is `TAKEN`:** the names are common single words on `.com`. Move to another suffix in the acceptable set, or to two-word compounds.
 - **`LIKELY FREE`, but the registrar says taken:** the registrar is right. DNS and RDAP lag, and reserved names look free.
-- **Everything on `.io` is `UNVERIFIABLE`:** working as intended. `.io` has no RDAP server. Check by hand.
-- **`could not reach IANA bootstrap`:** no network. `TAKEN` results from DNS are still valid.
-- **`RDAP rate-limited`:** re-run only those domains a minute later.
+- **Everything on `.io` is `UNVERIFIABLE`:** expected when the suffix has no RDAP server. Check by hand.
+- **RDAP returns `000`:** the request never got through (no network, or the host is blocked). `TAKEN` results from DNS are still valid.
+- **RDAP returns `429`:** rate-limited. Retry only those domains a minute later.
 - **The founder loves a name that scores 8:** do not overrule them. Name the rules it fails and what each one will cost, then let them decide.

@@ -19,6 +19,29 @@ Score each dimension 0–5 with the anchors in "How to judge it." Then read the 
 | **Extensibility requirement** | **3%** | **0:** fixed capability. **2:** configurable. **3:** customers create workflows/templates. **5:** third parties should build extensions, apps, or integrations on top. | High → platform/API/SDK/plugin ecosystem rather than merely an application. |
 | **Audit / control requirement** | **2%** | **0:** failure is trivial and reversible. **2:** history/undo helpful. **3:** approvals/logs important. **5:** consequential actions require audit trails, permissions, explanations, rollback, or compliance. | High often creates a necessary UI even for an otherwise agent-native product: logs, approvals, history, permissions, exceptions. |
 
+## Points table
+
+Points = weight × score ÷ 5. The two reversed dimensions use (5 − score) in place of the score. Look the points up here and add them with a running total.
+
+| Dimension | Weight | 0 | 1 | 2 | 3 | 4 | 5 |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Interface essentiality | 15% | 0 | 3 | 6 | 9 | 12 | 15 |
+| Agent substitutability (reversed) | 10% | 10 | 8 | 6 | 4 | 2 | 0 |
+| Visual / spatial dependence | 10% | 0 | 2 | 4 | 6 | 8 | 10 |
+| Workflow ownership | 10% | 0 | 2 | 4 | 6 | 8 | 10 |
+| Background / autonomous execution | 9% | 0 | 1.8 | 3.6 | 5.4 | 7.2 | 9 |
+| Durable state requirement | 8% | 0 | 1.6 | 3.2 | 4.8 | 6.4 | 8 |
+| External integration dependence | 8% | 0 | 1.6 | 3.2 | 4.8 | 6.4 | 8 |
+| Device / environment dependence | 7% | 0 | 1.4 | 2.8 | 4.2 | 5.6 | 7 |
+| Human judgment / intervention frequency | 5% | 0 | 1 | 2 | 3 | 4 | 5 |
+| Collaboration / permission complexity | 5% | 0 | 1 | 2 | 3 | 4 | 5 |
+| Latency / interaction loop | 4% | 0 | 0.8 | 1.6 | 2.4 | 3.2 | 4 |
+| Distribution-context fit (reversed) | 4% | 4 | 3.2 | 2.4 | 1.6 | 0.8 | 0 |
+| Extensibility requirement | 3% | 0 | 0.6 | 1.2 | 1.8 | 2.4 | 3 |
+| Audit / control requirement | 2% | 0 | 0.4 | 0.8 | 1.2 | 1.6 | 2 |
+
+**Check yourself:** the scores 1, 5, 1, 2, 0, 1, 0, 1, 2, 0, 1, 5, 0, 0, in the order above, give 3 + 0 + 2 + 4 + 0 + 1.6 + 0 + 1.4 + 2 + 0 + 0.8 + 0 + 0 + 0 = 14.8, which rounds to **15/100**.
+
 ## Test questions
 
 Use one question per dimension to score consistently. Each question points back to the anchors above. It does not replace them.
