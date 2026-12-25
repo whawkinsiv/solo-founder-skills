@@ -2,7 +2,7 @@
 
 Six dimensions, scored 1–5 each, 30 points total. Used in `verdict` mode to convert gathered evidence into a call.
 
-**Assign the six numbers from this file, then run `scripts/score.py` to get the total and verdict.** The bands and override rules below are documented here so you can see the reasoning, but the script is what applies them — summing six numbers by eye is how a verdict ends up disagreeing with its own score.
+**Assign the six numbers from this file, write the sum out, then read the verdict from the band.** Do the steps in order and show them, as Step 5 of the skill describes. Adding the numbers silently is how a verdict ends up disagreeing with its own score.
 
 ## The dimensions
 
@@ -26,7 +26,7 @@ Dimension 3 is the one founders and scorecards both get wrong, so it is worth sa
 | 25–30 | **Build** | Strong go. Sell the first 10 by hand (manual delivery test), then build. |
 | 18–24 | **One more experiment** | Promising. Name the weakest dimension and design a test for it. |
 | 12–17 | **Pivot the angle** | The problem may be real but this framing isn't working. Change audience or wedge, re-test. |
-| < 12 | **No-go** | Find a different problem. Save the brief and move on. |
+| 6–11 | **No-go** | Find a different problem. Save the brief and move on. |
 
 ## Rules
 

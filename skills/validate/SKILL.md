@@ -1,8 +1,8 @@
 ---
 name: validate
-description: "Use this skill to test whether an idea is worth pursuing before building it, or to find an idea in the first place: 'is this a good idea,' 'should I build this,' 'pressure test my idea,' 'how do I know anyone wants this,' 'I don't have an idea yet,' 'do it by hand first,' 'concierge MVP,' 'go/no-go,' or 'how big is this market.' Designs the cheapest test, scores the evidence with a script, and returns a dated verdict. Not for choosing what form to build (use is-this-an-app) or for getting customers after a go (use first-customers)."
+description: "Use this skill to test whether an idea is worth pursuing before building it, or to find an idea in the first place: 'is this a good idea,' 'should I build this,' 'pressure test my idea,' 'how do I know anyone wants this,' 'I don't have an idea yet,' 'do it by hand first,' 'concierge MVP,' 'go/no-go,' or 'how big is this market.' Designs the cheapest test, scores the evidence on six dimensions, and returns a dated verdict. Not for choosing what form to build (use is-this-an-app) or for getting customers after a go (use first-customers)."
 metadata:
-  version: 1.0.0
+  version: 1.1.0
 ---
 
 # Validate
@@ -65,15 +65,15 @@ If nobody else has shown they want this, the test is conversations first. Hand t
 
 Only with real results in hand. Read `references/scorecard.md` and assign all six scores. A dimension with no evidence scores 1. If market size is unknown, use the bottom-up method in the scorecard.
 
-Run the script. The path is relative to the folder that holds this SKILL.md:
+Then work out the verdict in this order, and show each line:
 
-```bash
-python3 scripts/score.py \
-    --frequency 3 --intensity 3 --willingness 1 \
-    --market 3 --advantage 5 --solutions 3
-```
+1. **Add the six scores in writing:** `frequency 3 + intensity 3 + willingness 1 + market 3 + advantage 5 + solutions 3 = 18`. Never state a total without the sum.
+2. **Look up the band** in the scorecard: 25–30 Build, 18–24 One more experiment, 12–17 Pivot the angle, 6–11 No-go.
+3. **Apply the payment cap.** If willingness to pay is 1 and the band is Build, the verdict becomes One more experiment. The cap only lowers a verdict. It never raises Pivot the angle or No-go.
+4. **Check the advantage trap.** If unique advantage is 4 or 5 and the total is under 18, say that expertise does not rescue a weak idea. The verdict stays where it is.
+5. **Name the weakest dimension** (the lowest score, or the first listed if several tie) and every dimension that scored 1. The next experiment aims at the weakest.
 
-Take the verdict from the script, not from your own reading of the bands. The script applies the two override rules: willingness to pay of 1 caps the verdict at "One more experiment", and a high unique-advantage score never rescues a low total. Show all six numbers in the brief.
+The verdict is whatever these steps produce. Do not adjust it because the idea feels stronger or weaker than its score. If the verdict looks wrong, recheck the evidence behind a score, and say which score changed and why.
 
 ## Step 6: Write the brief
 
@@ -92,7 +92,7 @@ Take the verdict from the script, not from your own reading of the bands. The sc
 **Test:** … · **Metric:** … · **Bar:** … · **Result:** …
 
 ## Score
-<the six scores and the total, from the script>
+<the six scores, the written sum, and any cap from Step 5>
 
 ## Next test
 <the weakest dimension, and the cheapest test that would move it>

@@ -286,7 +286,7 @@ larger brand.*
 
 **Test, in order:**
 
-1. Run `scripts/check-availability.py` on the candidate.
+1. Check the candidate with DNS and RDAP, as `availability.md` in this folder describes.
 2. Search the bare word. Is there a larger company with the same name in an adjacent
    market? If yes, score 0 regardless of domain availability — you will compete for
    your own name forever.
