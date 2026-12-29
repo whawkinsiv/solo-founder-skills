@@ -13,7 +13,12 @@ Payment provider export, bank or card statement, invoices from hosting, AI, emai
 
 ## 2. Work out a normal month
 
-**Repeating revenue:** monthly plans that really got paid, plus annual plans divided by 12. Leave out one-time work, setup fees, and refunds. List those separately, since they're real money and won't come again by themselves.
+**Normal revenue** is what the app brings in without a special effort:
+
+- subscriptions: monthly plans that really got paid, plus annual plans divided by 12
+- one-time purchases and usage charges, if that is how the app sells: the average of the last three months
+
+Leave out custom work, setup fees, lifetime deals, and a launch or holiday spike. List those separately, since they're real money and won't come again by themselves.
 
 Then subtract:
 

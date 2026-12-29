@@ -50,10 +50,10 @@ If one customer brings in more than a quarter of the revenue, show profit with a
 
 Check these four in order and stop at the first that is true:
 
-1. A stranger can't pay, or paying customers could see each other's data: **ready-to-charge**
-2. Nobody can say who pays for this and what they use today: **pick-buyer**
-3. Fewer than 10 strangers have ever paid: **first-customers**
-4. Three tests in a row have failed, or the founder is near the end of their money: **change-course**
+1. Three tests in a row have failed, or the founder is living on savings with under six months left: **change-course**
+2. A stranger can't pay, or paying customers could see each other's data: **ready-to-charge**
+3. Nobody can say who pays for this and what they use today: **pick-buyer**
+4. Fewer than 10 strangers have ever paid: **first-customers**
 
 Otherwise, try each lever below at a value the app could plausibly reach in two months, and redo step 3. Choose the one that adds the most profit for the hours the founder has.
 
