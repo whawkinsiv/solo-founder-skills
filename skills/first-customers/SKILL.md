@@ -1,79 +1,86 @@
 ---
 name: first-customers
-description: "Use this skill to get paying customers one at a time and to plan a launch: 'how do I get my first customers,' 'find customers,' 'write cold outreach,' 'who should I contact,' 'follow up,' 'nobody replies,' 'plan my launch,' or 'Product Hunt.' Gets the first 10 paying customers by hand, starting with people the founder knows, then grows to 100, with a launch only after the first 10. Not for writing the sales page (use landing-page) or for keeping customers (use retention)."
-metadata:
-  version: 1.0.0
+description: Use when a built app has fewer than about ten paying strangers, when the founder asks how to get first customers, who to contact, what to say in an email, message, call, or demo, how to ask for money, or wants to send a cold email blast or run ads when almost nobody has paid.
 ---
 
-# First Customers
+# Sell to the first ten by hand
 
-Sell one person at a time. Get the first 10 paying customers by hand. Then grow to 100. Most early growth comes from direct outreach, not from a launch.
+Finish line: ten strangers have paid, or thirty of the right people have said no and you know why. Launches, ads, and content come after this, because they multiply something that works, and nothing works yet.
 
-Read ABOUT-ME.md first, if it exists. Outreach should sound like the founder.
+## 1. Set the offer before writing to anyone
 
-## Step 1: Contact people in this order
+Read `MONEY.md`. You need the buyer, the result, the price, and a way to take money today (a payment link is enough). If the buyer or price is missing, pick the best one from what you can see, say it's a guess, and continue.
 
-Each group is harder to sell to than the one before. Learn the pitch where mistakes cost least.
+The offer for the first ten:
 
-1. **People the founder knows who have the problem:** former colleagues, past clients, professional contacts. Ask them to buy, not to share a post. Friends and family can buy, but do not count them toward the first 10. They pay to support the founder, not to solve a problem.
-2. **Communities the founder already belongs to:** forums, groups, associations, Slack or Discord servers. List everyone there who has talked about the problem, and contact each one personally.
-3. **Strangers with a pain signal.** Use the prospect list in Step 2.
+> \$[price] a month. I'll set it up with you this week, on your real [clients, stock, jobs]. If it isn't useful in 30 days, I'll refund you.
 
-**If the founder works in the customer's field,** this is the strongest advantage they have. Lead with it ("I've been a bookkeeper for 12 years, and I built this because..."). Go where the field already gathers: associations, trade newsletters, conferences, and industry forums.
+A discount is fine only in return for something, such as a quote for the page. Free is not an offer, because it teaches you nothing about whether they'd pay.
 
-## Step 2: Build the prospect list (for strangers)
+## 2. List names in this order
 
-A spreadsheet: `Name | Role | Company | Source | Pain signal | Status | Last contact | Notes`.
+1. People already using it or who signed up and stalled
+2. People the founder knows who **have the problem themselves**
+3. People one introduction away
+4. Strangers who fit, found one at a time from directories, association lists, maps, job posts, and public complaints
 
-**The pain signal is the most important column:** the specific reason you think this person has the problem now. Good signals: a post complaining about it, a bad review of a competitor, a job post for the work your product removes, a question in a forum.
+Friends and family without the problem are not prospects. They can introduce people.
 
-Good sources: communities where the customer asks questions, review sites (read the 1–3 star reviews of competitors), job boards, and LinkedIn searches by job title.
+Read whatever contact file exists and rank it. For each of the first ten, note why them, and how much they could be worth (someone with several locations is worth more than someone with one). For strangers, use public business contact details, and never invent a name or an address.
 
-## Step 3: Write problem-first messages
+## 3. Write each message separately
 
-```
-[1–2 sentences that show you know THEM and THEIR problem]
-[1 sentence on your connection to the problem]
-[1 sentence on what you offer — the outcome, not the features]
-[1 low-effort ask: a 15-minute call, or the offer itself]
-```
+Every message has four parts, under 90 words, with no link and no attachment:
 
-- Under 150 words. Personalize the first two sentences for every person.
-- Lead with their problem, never with the product name.
-- No fake urgency. Ask for 15 minutes, not 30.
+1. **Why you're writing to them**, something true and specific
+2. **The problem**, in the words they'd use
+3. **What you'll do for them**, with the price
+4. **One easy question** that leads to a start
 
-Write two versions: one for people the founder knows, and one for a stranger with a pain signal.
+> Hi Rosa, I saw your post about losing the Hendersons' second fitting because nobody called them back. I built a tool that texts brides before each fitting and moves the slot if they can't come. It's \$35 a month, and I'd load your spring calendar for you. Want to do that this week?
 
-## Step 4: Follow up, then stop
+Put the price or a paid start in at least half of the messages, warm ones included. "Can I get your feedback?" gets feedback. Write all ten, ready to paste, with the founder's voice and no placeholders you could have filled in.
 
-- **Day 3:** short, adds something useful.
-- **Day 8:** a different angle or proof point.
-- **Day 15:** "I'll assume the timing isn't right. If [problem] comes back, I'm at [email]."
+Follow up twice, three and seven days later, each time with something new: an answer, a sample made with their public details, a date.
 
-Stop after three follow-ups.
+## 4. The conversation
 
-## Step 5: Run it every day
+1. Ask about the last time the problem came up, what they did, and what it cost.
+2. Show the app doing that one thing, with their real data. Skip the tour.
+3. Say the price once: "It's \$35 a month. Shall we set it up now?" Then be quiet.
+4. If yes, send the payment link while you're still talking, then set it up together.
+5. If no, ask: "What would have to be true for this to be worth it?" Write down their exact words.
+6. Either way, ask who else has this problem.
 
-- Each day: 10 new personal messages, the follow-ups that are due, and replies to yesterday's answers.
-- Each week: check the reply rate. If fewer than 5% reply after 50 messages, fix the targeting or the message before sending more.
-- On calls: listen for 70% of the time. Ask how they handle the problem today. Write down objections word for word. An objection heard 3 or more times is a product or pricing priority.
+"Send me some information" and "I'd definitely use this" mean no until there's a date or a payment.
 
-## Step 6: Launch, after the first 10
+## 5. Cold email: when and how much
 
-A launch is a celebration with the customers who already paid, plus a burst of attention. It is not how the first customers arrive.
+Start with it only when the people above are used up, or there are none. Then:
 
-1. **Before the launch:** ask paying customers for a quote you may publish, and ask them to share on the day.
-2. **Launch day:** tell everyone at once. Email the founder's list, post on the founder's one platform, and post in the communities where the customers are (for a technical or founder audience, Show HN, Indie Hackers, or Product Hunt). Reply to every comment.
-3. **The next 30 days:** share what happened with real numbers, ship one thing people asked for and announce it, and thank people by name.
+- 10 to 20 a day, one at a time, each written for that person. Expect replies from a few in a hundred at best.
+- Never send a bulk list from the domain that delivers the app's own email. Complaints there can put customers' receipts and reminders in spam. A new domain for cold email needs two to three weeks of light use before it can carry a list.
+- Don't use bought lists. The addresses are stale, the people never heard of you, and many email tools ban them.
+- US law requires a real sender, a postal address, and a working opt-out, for business email too. Canada, the UK, and the EU often require consent first.
 
-Offer one launch incentive at most, such as a founding-customer price. Measure the launch by **new paying customers within 30 days**, not by upvotes or sign-ups.
+If the founder is set on a blast, give them the version that won't hurt: the best 50 names, checked by hand, sent over a week. Then compare its results with the ten personal messages.
 
-## Output
+## 6. Keep score
 
-```
-First 20 people:  <name | group 1/2/3 | pain signal>
-Messages:         <the version for people the founder knows, and the version for strangers>
-Follow-ups:       <dates>
-Weekly target:    <messages sent, conversations, paying customers>
-Count so far:     <paying customers> of 10 (then 100)
-```
+Make a small tracker outside any public repository: name, contacted, replied, talked, heard the price, paid, their words. Count each stage every week.
+
+| Where it stops | What to change |
+|---|---|
+| Few reply | The people, then the first line |
+| They reply and won't talk | The problem isn't pressing for them. Try the next kind of buyer |
+| They talk and nobody hears a price | The founder. Say the price in the next one |
+| They hear it and don't buy | Their reason, in their words: result, trust, price, or timing |
+| They pay and don't use it | Set it up with them again, then **activate-users** |
+
+For a consumer app at a few dollars, selling one by one won't pay for the hours, and it's still how you learn why people buy. Do it with ten, then go to **find-channel**.
+
+## 7. Reply and record
+
+Give the first names to contact with their messages, the count and date for this week ("ten sent by Friday, three conversations, one paid"), and what happens if it misses. Do the list and the drafts now. The founder sends them, unless they tell you to.
+
+Save the job and the counts in `MONEY.md`, without names or addresses. If the file is new, use these headings: This week's job, Numbers, Decisions, Parked, Log. If another job there is still open, say which comes first.

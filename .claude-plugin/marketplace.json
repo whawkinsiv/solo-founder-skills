@@ -1,13 +1,13 @@
 {
   "name": "solo-founder-skills-marketplace",
-  "description": "Skills for solo, bootstrapped founders building a software business alone with Claude Code.",
+  "description": "Skills for solo, bootstrapped founders who have a finished app and want it to make $1,000 a month in profit.",
   "owner": {
     "name": "Will Hawkins"
   },
   "plugins": [
     {
       "name": "solo-founder-skills",
-      "description": "21 skills for a solo, bootstrapped founder building a software business alone with Claude Code: validate the idea, sell the first 10 customers by hand, build the smallest version, ship it safely, and grow to 100.",
+      "description": "Eleven skills for getting an app you have already built to $1,000 a month in profit, working alone and without investors: find what is holding it back, pick a buyer, price it, get paid, find customers, keep them, and know when to stop.",
       "source": "./",
       "category": "productivity",
       "author": {
