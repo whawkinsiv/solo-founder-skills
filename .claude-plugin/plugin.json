@@ -1,12 +1,22 @@
 {
   "name": "solo-founder-skills",
-  "version": "1.1.0",
-  "description": "21 skills for a solo, bootstrapped founder building a software business alone with Claude Code: validate the idea, sell the first 10 customers by hand, build the smallest version, ship it safely, and grow to 100.",
+  "version": "2.0.0",
+  "description": "Eleven skills for getting an app you have already built to $1,000 a month in profit, working alone and without investors: find what is holding it back, pick a buyer, price it, get paid, find customers, keep them, and know when to stop.",
   "author": {
     "name": "Will Hawkins",
     "url": "https://github.com/whawkinsiv"
   },
   "repository": "https://github.com/whawkinsiv/solo-founder-skills",
   "license": "MIT",
-  "keywords": ["solo-founder", "bootstrapping", "indie-hacker", "saas", "validation", "first-customers", "claude-code"]
+  "keywords": [
+    "solo-founder",
+    "bootstrapping",
+    "indie-maker",
+    "saas",
+    "pricing",
+    "first-customers",
+    "marketing",
+    "churn",
+    "profit"
+  ]
 }
