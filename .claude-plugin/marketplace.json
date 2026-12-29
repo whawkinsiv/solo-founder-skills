@@ -6,7 +6,7 @@
   },
   "plugins": [
     {
-      "name": "solo-founder",
+      "name": "solo-founder-skills",
       "description": "21 skills for a solo, bootstrapped founder building a software business alone with Claude Code: validate the idea, sell the first 10 customers by hand, build the smallest version, ship it safely, and grow to 100.",
       "source": "./",
       "category": "productivity",
@@ -14,5 +14,8 @@
         "name": "Will Hawkins"
       }
     }
-  ]
+  ],
+  "renames": {
+    "solo-founder": "solo-founder-skills"
+  }
 }

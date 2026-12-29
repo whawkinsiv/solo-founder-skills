@@ -2,7 +2,7 @@
 name: is-this-an-app
 description: "Use this skill when a founder has a new product idea and is about to build it, to decide what form it should take: a web app, mobile app, browser extension, automation, agent skill, API, or no build at all. Also use for 'is this an app,' 'should this be a SaaS,' 'web app or Chrome extension,' 'could this just be a Zapier or a GPT,' or 'I want to build an app that...' Scores the idea on a 14-dimension matrix and returns the best form, the code and infrastructure it needs, and the build risk. Not for testing whether anyone wants the idea (use validate)."
 metadata:
-  version: 1.0.0
+  version: 1.1.0
 ---
 
 # Is this an app?
@@ -19,22 +19,25 @@ Read `references/matrix.md`. Score each of the 14 dimensions 0–5 against its a
 
 If you cannot score a dimension from what the founder said, ask. If the founder wants an answer now, make your best guess and mark that score as a guess.
 
-## Step 3 — Run the script for the weighted total
+## Step 3 — Work out the weighted total
 
-The script path is relative to the folder that holds this SKILL.md, not to your project:
+Use the points table in `references/matrix.md`. For each dimension, look up the points for its score. The table already applies the weights, so do not multiply anything yourself.
 
-```bash
-python3 scripts/score.py \
-    --interface 1 --agent 5 --visual 1 --workflow 2 --background 0 \
-    --state 1 --integration 0 --device 1 --judgment 2 --collaboration 0 \
-    --latency 1 --distribution 5 --extensibility 0 --audit 0
+Write out one row per dimension with a running total, then round the last running total to a whole number:
+
+```
+| Dimension | Weight | Score | Points | Running total |
+|---|---:|---:|---:|---:|
+| Interface essentiality | 15% | 1/5 | 3 | 3 |
+| Agent substitutability (reversed) | 10% | 5/5 | 0 | 3 |
+| Visual / spatial dependence | 10% | 1/5 | 2 | 5 |
 ```
 
-If your agent reports `No such file or directory`, it used the wrong working directory: prefix the path with the folder this file was loaded from.
+Include all 14 rows. Never state a total without the rows that produce it.
 
-The script prints a table with each score, its weight, and its points, and a total out of 100. A higher total means the idea leans more toward a standalone app.
+The total is out of 100. A higher total means the idea leans more toward a standalone app.
 
-The script counts two dimensions in reverse: agent substitutability and distribution-context fit. A high score on either one argues against a standalone app, so a plain sum would count it toward one.
+Two dimensions count in reverse: agent substitutability and distribution-context fit. A high score on either one argues against a standalone app, so their points go down as the score goes up. The table handles this.
 
 ## Step 4 — Decide the form
 
@@ -59,7 +62,7 @@ Possible later addition: <what could come later, and why>
 Build risk: <what building a heavier form than this would add, and how little it would add to the core value>
 ```
 
-Below the answer, show the table from the script. Add a column with the directional signal that each score triggered, and mark any guessed score as a guess. The founder can then see which scores drove the answer and challenge any of them.
+Below the answer, show the table from Step 3. Add a column with the directional signal that each score triggered, and mark any guessed score as a guess. The founder can then see which scores drove the answer and challenge any of them.
 
 ## Step 6 — Save and hand off
 
@@ -90,9 +93,3 @@ Build risk: turning the framework into a questionnaire SaaS would add accounts, 
 ```
 
 Then the score table, with the directional signal for each score.
-
-## Troubleshooting
-
-### The script fails
-
-**Cause:** A score is outside 0–5, or a flag is missing. **Solution:** The error message names the bad flag. All 14 flags are required. If the path fails, resolve `scripts/score.py` against the folder this SKILL.md was loaded from.
